@@ -143,8 +143,6 @@ Map L3 + R3 on my Bluetooth controller to start and stop the 60-second clip reco
 
 <div align="center">
 
-**Built by Better Over There**
-
 *If software annoys you, build the app you wish existed.*
 
 <br>

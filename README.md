@@ -8,9 +8,13 @@ This repo holds prompts and setup steps only. It has no code, ROMs, BIOS files, 
 
 <br>
 
-[YouTube](https://www.youtube.com/@BetterOverThere) · [X](https://x.com/betteroverthere) · [Website](https://betteroverthere.com)
+<a href="https://betteroverthere.com"><img src="assets/website.svg" height="36" alt="Better Over There"></a>&nbsp;
+<a href="https://www.youtube.com/@BetterOverThere"><img src="assets/youtube.svg" height="36" alt="YouTube"></a>&nbsp;
+<a href="https://x.com/betteroverthere"><img src="assets/x.svg" height="36" alt="X"></a>
 
 <br>
+
+*If software annoys you, build the app you wish existed.*
 
 </div>
 
@@ -145,7 +149,9 @@ Map L3 + R3 on my Bluetooth controller to start and stop the 60-second clip reco
 
 <br>
 
-[YouTube](https://www.youtube.com/@BetterOverThere) · [X](https://x.com/betteroverthere) · [Website](https://betteroverthere.com)
+<a href="https://betteroverthere.com"><img src="assets/website.svg" height="36" alt="Better Over There"></a>&nbsp;
+<a href="https://www.youtube.com/@BetterOverThere"><img src="assets/youtube.svg" height="36" alt="YouTube"></a>&nbsp;
+<a href="https://x.com/betteroverthere"><img src="assets/x.svg" height="36" alt="X"></a>
 
 <br>
 
